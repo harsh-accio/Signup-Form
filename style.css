@@ -1,0 +1,179 @@
+/* Signup Page Container */
+body {
+  position: relative;
+  width: 1578px;
+  height: 1020px;
+  background: #FFFFFF;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Background Rectangle */
+body::before {
+  content: '';
+  position: absolute;
+  width: 1728px;
+  height: 1117px;
+  left: 0px;
+  top: 0px;
+  background: #000000;
+  z-index: -1;
+}
+
+/* Signup Title */
+header h1 {
+  position: absolute;
+  width: 600px;
+  height: 144px;
+  left: 202px;
+  top: 154px;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 77px;
+  color: #FFFFFF;
+}
+
+/* Form Groups */
+form label {
+  position: absolute;
+  font-style: normal;
+  font-weight: 300;
+  font-size: 24px;
+  line-height: 29px;
+  color: #FFFFFF;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form input[type="date"] {
+  position: absolute;
+  width: 1177px;
+  height: 46px;
+  left: 202px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-weight: 300;
+  color: #FFFFFF;
+  outline: none;
+}
+
+/* Full Name */
+#fullname {
+  top: 278px;
+}
+label[for="fullname"] {
+  top: 278px;
+  left: 202px;
+}
+
+/* Email */
+#email {
+  top: 352px;
+}
+label[for="email"] {
+  top: 352px;
+  left: 202px;
+}
+
+/* Password */
+#password {
+  top: 426px;
+}
+label[for="password"] {
+  top: 426px;
+  left: 202px;
+}
+
+/* Confirm Password */
+#confirm-password {
+  top: 500px;
+}
+label[for="confirm-password"] {
+  top: 500px;
+  left: 202px;
+}
+
+/* Date of Birth */
+#dob {
+  top: 574px;
+}
+label[for="dob"] {
+  top: 574px;
+  left: 202px;
+}
+
+/* Radio Buttons */
+input[type="radio"] {
+  position: absolute;
+  width: 17px;
+  height: 17px;
+  border: 1px solid #FFFFFF;
+  border-radius: 50%;
+  outline: none;
+}
+#student {
+  left: 202px;
+  top: 656px;
+}
+label[for="student"] {
+  position: absolute;
+  left: 229px;
+  top: 650px;
+  font-weight: 300;
+  font-size: 24px;
+  color: #FFFFFF;
+}
+#employee {
+  left: 383px;
+  top: 656px;
+}
+label[for="employee"] {
+  position: absolute;
+  left: 407px;
+  top: 650px;
+  font-weight: 300;
+  font-size: 24px;
+  color: #FFFFFF;
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+  position: absolute;
+  width: 21px;
+  height: 21px;
+  left: 198px;
+  top: 713px;
+  border: 1px solid #FFFFFF;   /* make background transparent */
+ 
+}
+label[for="terms"] {
+  position: absolute;
+  width: 430px;
+  height: 29px;
+  left: 232px;
+  top: 709px;
+  font-weight: 300;
+  font-size: 24px;
+  color: #FFFFFF;
+}
+
+/* Submit Button */
+button[type="submit"] {
+  position: absolute;
+  width: 226px;
+  height: 58px;
+  left: 198px;
+  top: 808px;
+  background: #FFFFFF;
+  border: none;
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 24px;
+  color: #000000;
+  cursor: pointer;
+}
